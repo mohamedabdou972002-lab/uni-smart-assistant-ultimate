@@ -1,4 +1,3 @@
-
 {
   "name": "UNI SMART ASSISTANT ULTIMATE",
   "short_name": "UNI ASSISTANT",
@@ -11,5 +10,12 @@
   "theme_color": "#101827",
   "lang": "ar",
   "dir": "rtl",
-  "icons": []
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
